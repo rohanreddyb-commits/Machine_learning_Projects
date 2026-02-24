@@ -35,3 +35,4 @@ if model is not None:
         features = np.array([[voltage, intensity, sub_meter, hour]])
         prediction = model.predict(features)[0]
         st.success(f"Predicted Global Active Power: {prediction:.3f} kW")
+        
